@@ -1,55 +1,78 @@
+
 #EXTM3U
 
-#EXTINF:-1 tvg-name=“ARB” group-title=“Azərbaycan”,ARB
+# ================= AZERBAYCAN =================
+
+#EXTINF:-1 tvg-name="ARB" group-title="Azerbaycan",ARB
 https://operativmm.az/tvs/arb/stream5/stream.m3u8
 
-#EXTINF:-1 tvg-name=“Dünya TV” group-title=“Azərbaycan”,Dünya TV
+#EXTINF:-1 tvg-name="Dunya TV" group-title="Azerbaycan",Dunya TV
 https://stream.dunyatv.az/live/dunyatv.m3u8
 
-#EXTINF:-1 tvg-name=“Xəzər TV” group-title=“Azərbaycan”,Xəzər TV
+#EXTINF:-1 tvg-name="Xezer TV" group-title="Azerbaycan",Xezer TV
 https://operativmm.az/tvs/xezer/stream/index.m3u8
 
-#EXTINF:-1 tvg-name=“AzTV” group-title=“Azərbaycan”,AzTV
+#EXTINF:-1 tvg-name="AzTV" group-title="Azerbaycan",AzTV
 https://operativmm.az/tvs/az/stream9/index.m3u8
 
-#EXTINF:-1 tvg-name=“İctimai TV” group-title=“Azərbaycan”,İctimai TV
+#EXTINF:-1 tvg-name="Ictimai TV" group-title="Azerbaycan",Ictimai TV
 https://operativmm.az/tvs/ictimai/stream6/index.m3u8
 
-#EXTINF:-1 tvg-name=“ARB24” group-title=“Azərbaycan”,ARB24
+#EXTINF:-1 tvg-name="ARB24" group-title="Azerbaycan",ARB24
 https://operativmm.az/tvs/arb24/stream/index.m3u8
 
-#EXTINF:-1 tvg-name=“CBC TV” group-title=“Azərbaycan”,CBC TV
+#EXTINF:-1 tvg-name="CBC TV" group-title="Azerbaycan",CBC TV
 https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
 
-#EXTINF:-1 tvg-name=“ATV” group-title=“Azərbaycan”,ATV
+#EXTINF:-1 tvg-name="ATV" group-title="Azerbaycan",ATV
 https://operativmm.az/tvs/atv/stream/index.m3u8
 
-#EXTINF:-1 tvg-name=“Space TV” group-title=“Azərbaycan”,Space TV
+#EXTINF:-1 tvg-name="Space TV" group-title="Azerbaycan",Space TV
 https://operativmm.az/tvs/space/stream8/index.m3u8
 
-#EXTINF:-1 tvg-name=“Kanal S” group-title=“Azərbaycan”,Kanal S
+#EXTINF:-1 tvg-name="Kanal S" group-title="Azerbaycan",Kanal S
 https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
 
-#EXTINF:-1 tvg-name=“APA TV” group-title=“Azərbaycan”,APA TV
+#EXTINF:-1 tvg-name="APA TV" group-title="Azerbaycan",APA TV
 http://stream.apa.tv/apastream/index.m3u8
 
-#EXTINF:-1 tvg-name=“Baku TV” group-title=“Azərbaycan”,Baku TV
+#EXTINF:-1 tvg-name="Baku TV" group-title="Azerbaycan",Baku TV
 https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
 
-#EXTINF:-1 tvg-name=“İdman TV” group-title=“Azərbaycan”,İdman TV
+#EXTINF:-1 tvg-name="Idman TV" group-title="Azerbaycan",Idman TV
 https://operativmm.az/tvs/idman/stream4/stream.m3u8
 
-#EXTINF:-1 tvg-name=“Mədəniyyət TV” group-title=“Azərbaycan”,Mədəniyyət TV
+#EXTINF:-1 tvg-name="Medeniyyet TV" group-title="Azerbaycan",Medeniyyet TV
 https://str2.yodacdn.net/medeniyettele/index.m3u8?token=eyJ2IjoyLCJzaXRlIjoibWVkZW5peXlldCIsImlwIjoiMzcuMTE0LjE1MC4yMDUiLCJ1YWgiOiI4MDkxODJmOWZlNDY5MDIyIiwiaWF0IjoxNzk4ODc2NjMzLCJleHAiOjE3OTg5NjMwMzMsImp0aSI6IjE0NzM5YmNiYmVmNzhhNzIifQ.5MePlnrQz8gPNGPNu01vI5VGyJujQW4qQvX89pGXC4c
 
-#EXTINF:-1 tvg-name=“ARB Günəş” group-title=“Azərbaycan”,ARB Günəş
+#EXTINF:-1 tvg-name="ARB Gunes" group-title="Azerbaycan",ARB Gunes
 https://az2.canlitvplayer.com/azerbaijan/gunes/playlist.m3u8
 
-#EXTINF:-1 tvg-name=“Mahnı TV” group-title=“Azərbaycan”,Mahnı TV
+#EXTINF:-1 tvg-name="Mahni TV" group-title="Azerbaycan",Mahni TV
 https://mahnitvonline.xyz/mahnitv/index.m3u8
 
-#EXTINF:-1 tvg-name=“Real TV” group-title=“Azərbaycan”,Real TV
+#EXTINF:-1 tvg-name="Real TV" group-title="Azerbaycan",Real TV
 https://operativmm.az/tvs/realtv/stream2/index.m3u8
 
-#EXTINF:-1 tvg-name=“MTV” group-title=“Azərbaycan”,MTV
-https://proxy.hdtvcanli.com/https://yayin2.canlitv.fun/live/mtv.stream/playlist.m3u8?hash=62d73cfb044b604a7f9b3f95709b5440
+# ================= TURKIYE =================
+
+#EXTINF:-1 tvg-name="NOW" group-title="Turkiye",NOW
+https://nowtv.daioncdn.net/nowtv/nowtv.m3u8?ce=3&app=65fa8997-2b2f-4529-85ea-84318628a608&st=atSgY9lOQ0crjezUNmVKeA&e=1798891901&dfp_paln=AQzzBGQEmR9_TXtAMcFkUt688vYEbu-sI0r4TTbLwDZFYvkxWBQvQx1BbTonG0-I0uBMA-dPi5yRZFLl92wL8XD8rsSiiYNkA6PBBPzRWFj9O1Mwk1xfXXnc-W8IjZsoXvRzbhDQ1hkivK9Ehqpl2s2-mpISQvM2niWNisceJyYUXObWzmDo4eBNQIbslGBCyF69SZTUjULnsMauEHgq1FZjFSkqlMFYjDeERUUlJm1xLV3QMFfpk38r4XrkGSwACIIoSEUh8lnBqLCWJsR3o5NxG-IDJQnYPMWF9c0qSv0j4tGqp-QuGb0wf580DIsfKiqIsISeV2mFEl0IbiUSwFzdYGl_6Uh12JcXXY1IfTrWbJJjX_qENyJZJx8sJ60mnL40Q6SnzmmLnR55mT3Qeq3dsSj_xsTNLFWU3ZYgjJLU-ohJR63VecMsmdpvBZa57LFSVLpHWwyv6QawxDlimVA8vSDIFwujseIimQypuLmLHZ0MnOrLNW6JsPpmfZ1wQlDX9Q_XruU0m5BZ44lYj94OFNnXnjTlTlL_LpQBlM0BqvVkf5hIouodllFWXUDLMU76n4uasghtCiwsb6_gITo25LfdJhulvDB7B5lLtH_zwhZ3Z0XM_SWM3V1zXw5SDZL0kBIFXWh2Bv8U3_mJMf5BSWr7ybuWGBvX74VMF538LfmJbVqzQtNdyr9JRiBVB4zK0Zy7oFSd8TmcOMupZ82a14XWSJPD7J-v1B6ovB62tFIM6M6UQdvP4h_NEPpStjf0o_Tx8iX5hFzLqPYL4lMNdHm16qk6kq7NZ9qtxEPuAkbo0L9vpnvvV6QHIJFyq__oY4Xh63SZ1ZLZVE3sTtgBJasWp8U24M27-4SkebH8dfxnZOfsTzWZPNiRinvzN2UyM4fozN079QuIrIU-Epuo1J0OTT5eSjbhtsyRRAIgBKx7WaG4u-WjQF4N31QkMmYCPoyn8TbRo9-HD6yaRHmgfgZQI6eTCLIEQJr04w2-SxgtZK-QdmwNH5C4EKDhRKXyxpxLPWsDjX5QjMSeNfm_6VeWgzn6oq8hEkj6EnOrW9_4KuW08tFYSMwTOXhrgGgIZhMEYYDcALMxTjRYfcqUYdO4ww..&sid=91xii4hmmnl5&sig=e1f150cab53154c489de31a94417ae51
+#EXTINF:-1 tvg-name="Show TV" group-title="Turkiye",Show TV
+https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558&st=RBzhSuGauna0OGld-DJUVA&e=1664766175&tv=1&ppid=2e3c33e83e6d05aff047114e89706a8b&dfp_paln=AQzzBGQE5eaWLH-6bGi1qN0xhO1WNA3FUfSnhK9nlFzDGT_3V_BDyXDPoc2uyWnTXdt5sc6Lm_mrU9sZglZhz87VGC1ul8fAvv_dP-7fCzAbiQsdRl_tYwdmm0GGShvnE1NJHeNwj7wMXsAo9Zsm64M3TvKKevoE0tX2hCVJNqaRwVAtFcv9Hi-S4VUHs6DmPJKNBNB-WJrGusdc9A9zfTijYPln7nJ8NN3zEZfLHA4LmXWLRlsc-dqMfghh64PROm2W2dvR_bw2mqDucGuqTSiSqKbc-SaJs4EgPJF_9zNkb5DU-KUtZ03Ggy47CRD6No5SvxoTGYL-irwhIFA2GFXNCPOE8YX21_7kzaglQ0mTQBfQhMQtzA7RejKZPS5z1ZBl9t9E4Js2dQfnhpFFN0lL2eDeHLKEz-V3f4-Pba1GyJEeFH6uE3-J0K8SNuoW-JtJJ-oIzyakG3q2a3Q-l9vDQEAGEtaCA8FFVO5wADMIxhes37bxD6CPJqf5vvrVky4EsZU2H4IoTVWQqU1wK4lgLquDLsL2XxE7RwCmuxYoxd5rgDEd3jlXm2s4yvJe9_dJBeHsXD5SUeRndgYFx27WH1wWKEwrdwXCSp9Z5OHxoZ-lhFsEx1hyRfKYYVZmEeNsnsnU5gUQcsdLcivIMZC6Cwr-oTzRsW_nKjzx8O-gLiRC0TWEZgKwTcqfE5shOq-MOBcqlWHXRTeh6jzN0nli8_vKHVkPBrrZUgge29_rF5vpS25NA6FpgZq8hcH9yugW2pDlpfCqgRhuL7jbEz3MR0xsv79a90AlSQQbYsUD2Rr_fDuJCCeEZB6_1vsqj9YDLSJRNalKRnU__2pAkMU2r6Jw63RuttDbrFZMAzxqCpvbtevkODfu03bhJkBsDC9G6ytkPrQaE9U2bUwz9LkbLeklSNlcrOE7jmRiQXyk6R4JWPxZDLWFMLLpnchgBwShXFBXzY-SuxiPUlz8i7W1ypswgO4o0fHU5aeVnOv34eSv95_6TJVrdi4qOky3Vp41dn0x4Xw12wUdwmWTFSHsEapEcFTfj-zlUOWlaa5-DU9ypS-mNVXcrw6Eg7-P5iY7x-EurhP8KJ4e_-qwKH_XlV1uWLkpfZNxUPHXRJG7KnTK7q1d6Q6rubS8KGScmsmCDNnjfOcigMI-AF1G-HyB7QEVscf5&sid=91ximmroyfps&sig=2913c0461c7c5628bea5378f942b8e5f
+#EXTINF:-1 tvg-name="Kanal 7" group-title="Turkiye",Kanal 7
+https://kanal7.daioncdn.net/kanal7/kanal7.m3u8?app=f99587ad-1637-494d-8255-da35b09d17a1&ce=3&ppid=c910ee0b1574a45e3fb7fb642662b461&dfp_paln=AQzzBGQEq1aAH8b2jq7mJdaMxxTILZq-qno_FgXgUvzpZCng_JYyxD1uXlEohQjlPGN5G8bbf_rO4fk5IpwlGxs1GSxlxZgza_QsOXdw7HXo5hIr_Zz660cdORljWO9CPea9wBRBp_5HWh5UyKsaZxzqgHwkoGb1BCT-ccvkpmXdR5hahR1RAsibidg1fLDWSbZ7gWb0RDXfNnw4dEFFUlLZDExOkHaBZeZk8A9ZAZfwt8qWysHPiZu9bXOIyHQwr5e-SXLk51rGj_rGKh4GvBHdi7A7gpzfH5UGeAVYenRmn0cH1OenAPTzhwl3g8bacyULFxYacWoC7HhEXAB6XaVzB4Vt2TD5Slnhp1cTFPD0iTnX4Va0brfTkphnWO-4CXI7sQ02k7fHyVohqjN1jVAiOOHkdLhjWtufweJIcS_9J_XDtaqTVDJchBEX8o19ZGzHRqBO5hs0n2MGYrD67EUL36TU_6CJtAs5F2HrSuclm_cUGXaKn4gnV5wfoW1-ngzihhF0r9TCjGrifC6LYzBbKGeQe-ENw27b8P0ZRL3rHbntoQ2rzDrHb7pbK4JH9O4pXKzlgSUxi6pHETdPRHbXMOcEArFMNe1bkIjdNeXOFO4tl8utlIereZJkjLjSKcO1q8VMD2KNGxAAuD2dOLAI0t1_PRIGGxp71yEiPOCqAstHSKSbECKlMqorCSY3HekjvpVJoBf9XiAByE4NpoeohxtlxvihjDk1JFssPmNebeMUr2QE1YSC-_yQD4NRaTlJLYmP2iIvWSa9eJ8LXXBg0q5iDtzTuaelE27RnYZ3wtkNJ3INWwVn8Vaz39TUA_RYubIHuGeSzpg0tGhycOlMnSb74yqykWqrS0CQqilIi9CRqCBgxdatGl3AJIf0d67N7ShboHRuaT3PNnbqzQlAvjneysOTytkI36NWn1LDd_IPOo-DYAfRwwdQNum5QblsnPQKIpmkPTkFo0KKqB9FjTaGL_JvBlWaQxp4NBQsaH8_aBfNebL6uDSK3xqYwmlir8OVGcvGSoMRFsI6C6DoeFEr9aWYCjAnbI7rX7vl-Wwyzy7D9SNGQSi5ycphp5B_2mgpHgYDM69Z380Myynrksb7nF9BhygbJBLPahyTmjbkADbYRhgFr9ghhY1XR0kohePobo8FnVqPN3jDe_d9VPVkIivp2GYKyIYei-7q-ha6HkXf6FXp8bZm2DsYnNGR11lyNxDw883k65GReoxyXVoex_NxLBEaAZyCxfvYFWU9ebWreFdoBymdOE8GgYxJNHyzrhfnM62PaBO2e6KQYmQ2jIfkjXruqp2N8piXtKglw8taWxp3X40zhPb9XlS2I-jVvxEFs6wSl8aPOqz15TGuhHOji1Crf1GtRzB7-1BGo9JGyM9xH0GxDfNZRt1xssrLxwxlRk9bZBBN0e4C36lVrEFWQnT7ec_oARROtQ..&sid=91xjbsqlnk24&sig=ccc1a5b19a6f7f36d26b5c9231bceb2b
+#EXTINF:-1 tvg-name="Kanal D" group-title="Turkiye",Kanal D
+https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3&ppid=9042d8590a2ad3fee1b2ae41462e32fd&dfp_paln=AQzzBGQEJpLl4CzJYEdfew9rgrMGkR10r_gZwIKr93Ady9vYyRpCIvHKjemcZv56IVb9pm2DFUL3XBKmwg6Q2WEZ3ho6-a8qS0AP2KcnYSSZrwW3G6gkkTVT1t6d3cGKqweTtYebe7Vrdsyooakmp3PJjstQpy8AhVdQralS_qLpztuHNbTKBZUPJBZFdTUqjKWIgMptD_4gAh5xLpXzP5k5wDi2iPiwKYWEv-MzkCygiqXnML8tFxD1WnpvLFwIL6-OtpANKo2FmukOc_4DY0tXyXZWCcDPup8-C1Z6PaHRf0MvInveBefwdvoczN3hNNBpVauldtxE0Ed_8r3Ajo9mbrokk8AA-WwWJ1xHMBSWIg2e76PQexPAIlVnLW6PaFJDVm2ujasI-xik5z1wucNyAtlodWXMNQHceRb_9vDpdT3QbFVOa4R9EYyvzfif1xYnpUH37qsbSN_sS4hUB71Tjwj3nRQQtbUNXLxmB4I0y84ki5bLH2z9XfAaNA9cK5y0kxWRloWyN0Tpc_s1z5uugqAI4iGqUjO_RJu3kRkWWnXCA-inevpSvqId8XOC1IWx6pf40OhaoDBgtsApUAtjaEQLoGepaA8INj21Y3O6W9EmXoK7pZHeNrKVrp4kuNtNoJTWtALFmM_xLt2tKAB9Lmb6rkY_SOLwxiLc2uNBijnS33OmbYPGuqGaewF-kr9FSYybmaSHAQh8FXkXEMmxv2D1fDB6b8m4SBosuFYRN4UkqoiujZPGpcotEfsujLlGB2XvmZO8P81wVVUXtp70L8DFjbpQdpy0WFtT6IgdkUTusTcA6elx8gNnGcbLLp2VEOPq4i9vfm3qii4MsFtRqCsvcNAD2G3UTj-dWqOroaucaWYrIux7YwA3w9bA_0C7xLDulfm85HZe_oezp9vGhTl9rKUXwdTZpq89N5raECcygPOgCDdVuc3Ndj25mHTaNhHwUJLKTiKlsTT9OWkJGt-kKTQ4ST55PZdd8ivcL-Xb5k9On61z1cfgGEWr-rroLyh96jTyybnSWr1PTGmpysOOsDIuwOSTZRhjjNuaVymPtkF5r1sylAktw-fkW2YEtKyhDi3skPZm-Bunmk0ZXFXtExALX5HXEhgAjvwcVDWJizfKWztGPmJHHKT9yf-9-cRO0a9dHQz-PS0dhUq6eMZugMMJa6GErCjAMAZFeSui3hqEt9YImyz1L4HYE1aJZuWePv9lWq9SOQGFkPYWTGtbJTWdPIRDkqY422HOSab0PjVrfBo8heLcY7rvorfpiAXA_rBQdT-QUMcGkn97fi0GUeFdHRPvkvOox2NHjUmWW7WJA7c3mAJtwnrGrsy10ES-KxdjuM9VhRu5XXnd7NHswN6K70yUiGpZaLkMpp4CLZMabqZ7qbnLWA9ukAaLh1ORorGUA8l9N1pU8kFJsL9UCVewMT3lQxt0oEzbI0rpaIQyKuhtewZU3be3ZA..
+
+#EXTINF:-1 tvg-name="TRT 1" group-title="Turkiye",TRT 1
+https://trt.daioncdn.net/trt-1/master.m3u8?app=web&ppid=5100debdecbde56d629c97231348aadc&dfp_paln=AQzzBGQEpXlPgCnROtMqKqG8Ib4y9pl9PGPYQd04awAkMtB9m7g7XEVEgYs1yr8KuhwzFNUV8vu23dwgLMaZThPjlZ7MYCANuJEGpL7_SfwTmmx8qfhr52wpBOgJTOM3-E73B_DGAJvZAURbkTpkG3hN46RM2GnGV1p5_ANAeWpJc5ehH3N6xKAgr_V8FGfM2plI0J4gJE6ofCrTJt5CzvcjT_13iEM3V0igHHi-pF_Y36AiWozTs5i_WoDAKIvEuXUzPDC-hpNL_wdk-nTbfmdqID9FbCEavdXTuOJRcqudvoYqhpMJ3qzpN6Lsu8hBE26fV100HN2bFpgMZmEO64Po6uwCrUtlKObH_GT2e2lAhXjldKLHDNunLB_wRA7jIakdx-JkEkgTBYkcHy7zLCR9nZ8g7vsTAp5YgPE4h3gGYlEY-FfXHsnKwxyW3VbmSlOPYKiS8jEpXzSTuzg9fbIxIK_Hsto1TxTDjYF6sUQwxnHUzpYjNRsKozvvjZ_cGVZvl5J4kcQ9TJpT2FOH7ftaT9PLVEWgSbaUjyZDc7CjOUJGelM-c_b4175BggwfKQ6x-OZMFNb5e1lbfdYLtT6jQRrXCzFmUoemu0CZwbh1M_g7lpVKCS2NIS2zObnWCYTvxY28KYD2AhRJn38JMtFx3wqBfH-Dic2G1UOKuqEKsN-D6xGeW-IdxTRhvL5sxsTY51wBZt4S6csnJt-ceR0i61VhBWccE3sZ_ibyWFIps820qlH6Icu33Ppw3q3YK0dr1LhjMRqNsR3_gfc2zLGSA6mzy1iMWN4L_zraT052DArWC666GiN0c6LakZjmYMDzlXIdmgp7tbhbeyc-UPJl3fsdLoklT4JXrttBVpNH3ypk3aBFxWa3NOmDivaK6PWN80sJ0_m6r8k3ZgXrqR1l8GzzqdHUJNwNBOk2DwFKFQ0idZdY_DSvqwvu8W-rM_j-Su1jGROi07t5WxuSKE2eMHdvamcRluUpEkNUINAottpYSeZT4PXC9zQx2J8NNKhMVX6Wvwdida_FsaNB_MIY22gjmOP0zGseMhHa2Ongttc06wYETTnS_Ja4Ja1JOh3jfsQ8BcU8H-g1AxgSgrW5DCocBce1uKpfTXve93XlqhYlIn9gQW8H931N9jAKHUtyMjLSorIy97xqTo7-Y8QlKQ_EFnxRJfnjcdmYg3ukK_GFx_1SKxE8X0n8yC9NGvz4BtL9diDjSwDXP0t36t_fosxUrSiZ3pITaybgArpg6lQ7l0xhM39wcvuocJ5eubcf95_ftMs9OtTYO5nFweCW3-zmjgN_PBuEYJdvwFxFGcAUVnV3mzhojmX9LUsDKFsCQsUkcmZHSKO-haAA2GsKUDMjERmALu14dgQRFw3z4N2whBDPjoKytpMvYmCZFyvOZdJ8muMe
+
+#EXTINF:-1 tvg-name="ATV Turk" group-title="Turkiye",ATV Turk
+https://trkvz-live.ercdn.net/atvhd/atvhd.m3u8?st=ZkB7dAJrZ0Ifw0MMnbmM1w&e=1798923506
+
+#EXTINF:-1 tvg-name="Star TV" group-title="Turkiye",Star TV
+https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ppid=1b66e9d4c2c39ba762e827756271113c&dfp_paln=AQzzBGQEeP2QIQQgf_3SCaWliUOxXSAMBUUV5VmEW2jdc6AVPB8APk6g1I3R-ypKwNqagr3_POZMQRPFtyF3jbk5Wvzfz3855y2fBr_2YCHmbkU9Bj0oTbMsMF8CcxJkENPrd4Zfg6LNFlPZk-sFpBEPk6mO0VENsHCewQeV3cepmhU2sWT5eXgAJFrXkdTFPHj6X7vTCGqO8lacu4u-BydAP5TmT9r_bU5wR8ed43sMAj-ZyHM-SGpzHKS4cqckXjGdY_cEg0ifXy6MUGllHRkAbokHbbA_V1yP07fp4DZJ99SYvMRo87We_1tH0tKAqadqvvJBw6NoD9r2pnQRd3bOd5qHAiuoxiRuAWchlEkKJYgjxqt1kyip-hltxXtIQrVJdbZwvLAqhD-9tUswTjdLwJUJihyP90IDjaUrvKJ9afi8IXIV0Sad0pp5dF3QA47Dv7rb1zZzYgX5h0edjpLvpTxLYtNJBgM-bobGnx8MHBVNwlwM_FId8k4y-NlDWY9lLzYedXmRCOAs6QgiQk0QKHx73mFGzcS3c_t7idbediDnMX8JPJYcREzVl_ifCLTi5cnwWn3eRuCOy6In5aa4wYNfiML2M2wBNtGPHZ5P2Z8iOn4Z_kdXw9zCFa73pt_TsiM_q-umhw8qIh6nnBATyv5ldvb0m3m1IroNWIE2asuzsS02hcwt2nDB-mP7YVSQO3oZEIwJJTIVapE9D4K-Kesc6gaICu5hbT1P7LmIYJ4ZTjikeaZRKeKOt3eoaGjtccTmRWVGw-I2GhhUaxz2I9sjRU4nwM-1lRDKSJbKKdjo9c-fx6BPic6VLBGnwMlJjDPNYDH8m8-EYsWfNMK5694BAWiIm3GyVVSzchDbuaJXlG9tUcSziOAd8_OZbLOfJu2a7RUCLoP8xACkGPBB_dUVOexPc0_0dpAWriB0g98gBupXkZnzjpeH1V67hVD9v4WNICYrt01hjEkk0SWopbFEZYHoBtgWQV9qXjw643FEzPWIP5mnT-ZbtRDan4iMp4DXJf1V3Ah6t5u4Wic5zw1k1twyrJ7s4wJxbpSQqr50JxAknCDSb1P2MUz86xoJYA0x3pFa2lmdf_QEDnUK16DFTceCNC_gTVWxHba1f6a-c_cd919x6Kp6oGz93I_tnZhibcFXqognLZsBTWEene2FQlfu839ysxa_moyehWSXNXzS-KeP2HhAuI5K4RPrFAFNukb8SfCX0-qDBKuV9ILpZ_xvbVbFRXkMGX33idAlZsKKeXs05I3tSVyQozS-KVBgZw9AiKuxPoj764KZG9uFYtDDTxBvKB5PDocT57JJlGDUPM_GjDAvUnKrmAl8H3hWvWRPdMOnPlBffVe4-4ahb6CwyRm8t8l3qnIIJdVbHM-hzjnGGpxfQyl3p7l1pMoQImxcXBpMxY19ird-15mMgfOVGn1Rk2kSaojs9io0I1z6zKS38AGl3qw8i2USsQ..&sid=91xjrqlpcrsk&sig=b79c1059f422189ff020cb0aa351f327
+
+#EXTINF:-1 tvg-name="Al Zahra TV" group-title="Turkiye",Al Zahra TV
+https://ak.imamhussein.live/alzahratvlive/alzahra.smil/playlist.m3u8
